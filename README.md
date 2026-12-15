@@ -84,6 +84,10 @@ Built LOOKteracy, a webcam-based reading-literacy service that diagnoses how stu
 
 ### Certifications
 
+**AMD**
+
+[![AMD ROCm Certified Associate](https://img.shields.io/badge/ROCm%20Certified%20Associate-AMD-ED1C24?style=flat-square&logo=amd&logoColor=white)](https://www.credly.com/badges/488e947e-1d99-4599-a985-558d171943f0)
+
 **IBM SkillsBuild**
 
 [![Agentic AI with LangChain & LangGraph](https://img.shields.io/badge/Agentic%20AI%20%7C%20LangChain%20%26%20LangGraph-IBM%20SkillsBuild-054ADA?style=flat-square&logo=ibm&logoColor=white)](https://github.com/taeyang0505/taeyang0505/blob/main/Agentic%20AI%20with%20LangChain%20and%20LangGraph.pdf)
