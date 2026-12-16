@@ -62,7 +62,7 @@ Multi-class tabular classification using tree-based and ensemble methods.
 
 **[HOTOSM African Highway Segmentation Challenge](https://github.com/taeyang0505/HOTOSM-African-Highway-Segmentation-Challenge)**
 
-**18th Place**, among **486 participants** (top 4%) on Zindi. Extracted road centrelines from satellite imagery of African cities with an ensemble of 10 segmentation models (ConvNeXt, SAM 2 Hiera, DINOv2), neighbour-tile context inference and graph-based post-processing.
+**18th Place**, among **817 registered participants** (top 3%) on Zindi. Extracted road centrelines from satellite imagery of African cities with an ensemble of 10 segmentation models (ConvNeXt, SAM 2 Hiera, DINOv2), neighbour-tile context inference and graph-based post-processing.
 
 **[2026 National Parks Satellite Monitoring AI Challenge](https://aifactory.space/ko/competitions/9306)**
 
@@ -77,7 +77,7 @@ Detected newly built structures and tree removal as polygons from before/after s
 
 **3rd Place**. Forecast hourly subway boardings at 71 Incheon stations for four months with a stacked ensemble of LightGBM, XGBoost, CatBoost and TabM on top of a seasonal baseline.
 
-**[2026 INHA AX-EDU HACKERTON](https://github.com/taeyang0505/INHA-AX-EDU-Hackerton)**
+**[2026 INHA AX-EDU HACKATHON](https://github.com/taeyang0505/INHA-AX-EDU-Hackerton)**
 
 **2nd Place (Top Excellence Award)**. Built LOOKteracy, a webcam eye-tracking web app that diagnoses students' reading literacy from how they read and turns gaze data into teacher reports.
 
