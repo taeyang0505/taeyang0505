@@ -62,7 +62,7 @@ Multi-class tabular classification using tree-based and ensemble methods.
 
 **[HOTOSM African Highway Segmentation Challenge](https://github.com/taeyang0505/HOTOSM-African-Highway-Segmentation-Challenge)**
 
-**18th Place**, among **817 registered participants** (top 3%) on Zindi. Extracted road centrelines from satellite imagery of African cities with an ensemble of 10 segmentation models (ConvNeXt, SAM 2 Hiera, DINOv2), neighbour-tile context inference and graph-based post-processing.
+**18th Place**, among **817 participants** (top 3%) on Zindi. Extracted road centrelines from satellite imagery of African cities with an ensemble of 10 segmentation models (ConvNeXt, SAM 2 Hiera, DINOv2), neighbour-tile context inference and graph-based post-processing.
 
 **[2026 National Parks Satellite Monitoring AI Challenge](https://aifactory.space/ko/competitions/9306)**
 
