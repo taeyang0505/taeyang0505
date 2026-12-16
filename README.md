@@ -66,7 +66,8 @@ Multi-class tabular classification using tree-based and ensemble methods.
 
 **[2026 National Parks Satellite Monitoring AI Challenge](https://aifactory.space/ko/competitions/9306)**
 
-**1st Place (Grand Prize)**, among 136 teams. Detected new buildings and tree removal from before/after satellite image pairs. With no training data provided, built a training set from public aerial imagery and trained change-detection models with polygon post-processing.
+**1st Place (Grand Prize)** in Topic 3: Facility Change Detection, among **136 teams** (private score **0.7068898922**). Hosted by the Korea National Park Service on AIFactory.
+Detected newly built structures and tree removal as polygons from before/after satellite image pairs (0.55–0.7 m/px). With no training data provided, built the training set from license-checked public aerial imagery and change-detection datasets, deriving labels from building outlines and a tree-canopy segmenter and adding synthetic change pairs. Trained change-detection models with EfficientNet/ConvNeXt encoders, and tuned polygon post-processing and 8-view TTA directly on the official metric.
 
 **[2026 INHA AI Challenge](https://dacon.io/competitions/official/236736/overview/description)**
 
