@@ -60,26 +60,25 @@ Multi-class tabular classification using tree-based and ensemble methods.
 
 ### Competition & Awards
 
+**[HOTOSM African Highway Segmentation Challenge](https://github.com/taeyang0505/HOTOSM-African-Highway-Segmentation-Challenge)**
+
+**18th Place** (top 4%) on Zindi. Extracted road centrelines from satellite imagery of African cities with an ensemble of 10 segmentation models (ConvNeXt, SAM 2 Hiera, DINOv2), neighbour-tile context inference and graph-based post-processing.
+
 **[2026 National Parks Satellite Monitoring AI Challenge](https://aifactory.space/ko/competitions/9306)**
 
-**1st Place (Grand Prize)** in Topic 3: Facility Change Detection, among **136 teams**. Private leaderboard score: **0.7068898922**. Organized by the Korea National Park Service (hosted on AIFactory).
-Detected newly built structures and tree removal as polygons from bi-temporal satellite image pairs (0.55–0.7 m/px). With no training data provided, built the training set from license-checked public aerial imagery and change-detection datasets, deriving labels from building outlines and a tree-canopy segmenter and adding synthetic change pairs. Trained change-detection models with EfficientNet/ConvNeXt encoders, gated pair-level presence for the F1 term, and tuned polygon post-processing and 8-view TTA (max aggregation) directly on the official metric.
+**1st Place (Grand Prize)**, among 136 teams. Detected new buildings and tree removal from before/after satellite image pairs. With no training data provided, built a training set from public aerial imagery and trained change-detection models with polygon post-processing.
 
 **[2026 INHA AI Challenge](https://dacon.io/competitions/official/236736/overview/description)**
 
-**4th Place (Excellence Award)**, among **216 participants**. Private score: **0.2162** (lower is better).<br>
-[Project Repository](https://github.com/taeyang0505/2026-INHA-AI-Challenge)
-Generated 16-frame robot videos from a single image and a 16-step joint-action sequence. Fine-tuned DynamiCrafter-512 (a 1.44B-parameter video diffusion UNet) with actions injected through zero-initialized cross-attention tokens (absolute joints + deltas), trained in four stages on a single 32 GB GPU (SDPA attention, 8-bit AdamW), and froze the background at inference to suppress diffusion jitter.
+**4th Place (Excellence Award)**, among 216 participants. Generated 16-frame robot videos from one image and a joint-action sequence by fine-tuning the DynamiCrafter video diffusion model with action-conditioned cross-attention. [Project Repository](https://github.com/taeyang0505/2026-INHA-AI-Challenge)
 
 **[2026 SINCON](https://github.com/WSY129/SINCON_2026_GPT-GivePrizeTous)**
 
-**3rd Place**, Private leaderboard score (RMSLE): **0.149321**. Inha University inter-club AI competition (SINSA · INCOM · NETers), hosted on Kaggle.
-Forecast hourly subway boardings at 71 stations on Incheon Lines 1, 2 and 7 for July–October 2026 (123 days × 18 hourly slots, 157,194 predictions) in a single shot from data up to June 2026. Built a stacked ensemble of LightGBM, XGBoost, CatBoost and TabM trained on residuals over a seasonal baseline, validated with time-ordered 4-fold cross-validation, and added holiday and event corrections.
+**3rd Place**. Forecast hourly subway boardings at 71 Incheon stations for four months with a stacked ensemble of LightGBM, XGBoost, CatBoost and TabM on top of a seasonal baseline.
 
 **[2026 INHA AX-EDU HACKERTON](https://github.com/taeyang0505/INHA-AX-EDU-Hackerton)**
 
-**2nd Place (Top Excellence Award)**,Inha University AX-EDU Hackathon.
-Built LOOKteracy, a webcam-based reading-literacy service that diagnoses how students understand a text from how they read it, not only from their answers. Implemented face-recognition login with blink-based liveness checks (face-api.js, MediaPipe) and in-browser eye tracking with 9-point calibration (WebGazer.js). Turned gaze data into teacher reports covering heatmaps, scanpath replay, per-word fixation metrics and five-area scores, plus concept-level diagnosis and suggested student groupings. Runs fully offline from a single HTML file, with no install and no generative AI required.
+**2nd Place (Top Excellence Award)**. Built LOOKteracy, a webcam eye-tracking web app that diagnoses students' reading literacy from how they read and turns gaze data into teacher reports.
 
 
 ### Certifications
